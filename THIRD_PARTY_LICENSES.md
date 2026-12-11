@@ -1602,13 +1602,13 @@ Apache License
 
 Used by:
 
-- ab_glyph 0.2.32 (https://github.com/alexheretic/ab-glyph)
+- ab_glyph 0.2.33 (https://github.com/alexheretic/ab-glyph)
 - ab_glyph_rasterizer 0.1.10 (https://github.com/alexheretic/ab-glyph)
 - accesskit_xplat 0.2.2 (https://github.com/dioxuslabs/blitz)
 - dunce 1.0.5 (https://gitlab.com/kornelski/dunce)
 - gl_generator 0.14.0 (https://github.com/brendanzab/gl-rs/)
 - khronos_api 3.1.0 (https://github.com/brendanzab/gl-rs/)
-- owned_ttf_parser 0.25.1 (https://github.com/alexheretic/owned-ttf-parser)
+- owned_ttf_parser 0.25.3 (https://github.com/alexheretic/owned-ttf-parser)
 - petname-macros 3.2.0 (https://github.com/allenap/rust-petname)
 - ryu 1.0.23 (https://github.com/dtolnay/ryu)
 - sync_wrapper 1.0.2 (https://github.com/Actyx/sync_wrapper)
@@ -3758,7 +3758,7 @@ SOFTWARE.
 
 Used by:
 
-- form_urlencoded 1.2.2 (https://github.com/servo/rust-url)
+- form_urlencoded 1.2.3 (https://github.com/servo/rust-url)
 
 ```text
 Copyright (c) 2013-2016 The rust-url developers
@@ -3797,7 +3797,7 @@ Used by:
 - data-url 0.3.2 (https://github.com/servo/rust-url)
 - idna 1.1.0 (https://github.com/servo/rust-url/)
 - percent-encoding 2.3.2 (https://github.com/servo/rust-url/)
-- url 2.5.8 (https://github.com/servo/rust-url)
+- url 2.5.9 (https://github.com/servo/rust-url)
 
 ```text
 Copyright (c) 2013-2025 The rust-url developers
@@ -5432,7 +5432,7 @@ DEALINGS IN THE SOFTWARE.
 
 Used by:
 
-- cookie 0.18.2 (https://github.com/SergioBenitez/cookie-rs)
+- cookie 0.18.3 (https://github.com/SergioBenitez/cookie-rs)
 
 ```text
 Copyright (c) 2017 Sergio Benitez
@@ -10557,7 +10557,7 @@ Used by:
 - ordered-stream 0.2.0 (https://github.com/danieldg/ordered-stream)
 - parking 2.2.1 (https://github.com/smol-rs/parking)
 - pin-project-internal 1.1.13 (https://github.com/taiki-e/pin-project)
-- pin-project-lite 0.2.17 (https://github.com/taiki-e/pin-project-lite)
+- pin-project-lite 0.2.19 (https://github.com/taiki-e/pin-project-lite)
 - pin-project 1.1.13 (https://github.com/taiki-e/pin-project)
 - piper 0.2.5 (https://github.com/smol-rs/piper)
 - polling 3.11.0 (https://github.com/smol-rs/polling)
@@ -10571,11 +10571,11 @@ Used by:
 - rustversion 1.0.23 (https://github.com/dtolnay/rustversion)
 - semver 1.0.28 (https://github.com/dtolnay/semver)
 - send_wrapper 0.6.0 (https://github.com/thk1/send_wrapper)
-- serde 1.0.229 (https://github.com/serde-rs/serde)
+- serde 1.0.230 (https://github.com/serde-rs/serde)
 - serde_bytes 0.11.19 (https://github.com/serde-rs/bytes)
-- serde_core 1.0.229 (https://github.com/serde-rs/serde)
-- serde_derive 1.0.229 (https://github.com/serde-rs/serde)
-- serde_json 1.0.154 (https://github.com/serde-rs/json)
+- serde_core 1.0.230 (https://github.com/serde-rs/serde)
+- serde_derive 1.0.230 (https://github.com/serde-rs/serde)
+- serde_json 1.0.157 (https://github.com/serde-rs/json)
 - serde_path_to_error 0.1.20 (https://github.com/dtolnay/path-to-error)
 - serde_repr 0.1.21 (https://github.com/dtolnay/serde-repr)
 - smol_str 0.3.7 (https://github.com/rust-lang/rust-analyzer/tree/master/lib/smol_str)

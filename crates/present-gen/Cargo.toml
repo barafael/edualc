@@ -10,7 +10,7 @@ publish.workspace = true
 [dependencies]
 # Slint's own parser, at the fork's revision the window is built with, so the .slint files are
 # read as Slint reads them.
-i-slint-compiler = { git = "https://github.com/barafael/slint", rev = "3c0bee56b3ea2e99759d5d5dbbd54524207e1e61", version = "1.20.0" }
+i-slint-compiler = { git = "https://github.com/barafael/slint", rev = "d846ef231b18d2f5ab8b9566365ed616974ffe39", version = "1.20.0" }
 clap.workspace = true
 thiserror.workspace = true
 

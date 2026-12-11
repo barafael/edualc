@@ -40,19 +40,19 @@ two-face.workspace = true
 # widgets, so Qt would only add a dependency (and, at this revision, garbled italics).
 # Its features differ for the browser demo, below.
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
-slint = { git = "https://github.com/barafael/slint", rev = "3c0bee56b3ea2e99759d5d5dbbd54524207e1e61", version = "1.20.0", default-features = false, features = ["std", "compat-1-2", "accessibility", "backend-winit", "renderer-femtovg", "unstable-fontique-013"] }
+slint = { git = "https://github.com/barafael/slint", rev = "d846ef231b18d2f5ab8b9566365ed616974ffe39", version = "1.20.0", default-features = false, features = ["std", "compat-1-2", "accessibility", "backend-winit", "renderer-femtovg", "unstable-fontique-013"] }
 tracing-subscriber.workspace = true
 clap.workspace = true
 
 # The browser demo (`web/`): the window, drawn with WebGL into the page's canvas, with a scripted
 # daemon in place of Claude Code. No accessibility: AccessKit has no backend in a browser here.
 [target.'cfg(target_arch = "wasm32")'.dependencies]
-slint = { git = "https://github.com/barafael/slint", rev = "3c0bee56b3ea2e99759d5d5dbbd54524207e1e61", version = "1.20.0", default-features = false, features = ["std", "compat-1-2", "backend-winit", "renderer-femtovg", "unstable-fontique-013"] }
+slint = { git = "https://github.com/barafael/slint", rev = "d846ef231b18d2f5ab8b9566365ed616974ffe39", version = "1.20.0", default-features = false, features = ["std", "compat-1-2", "backend-winit", "renderer-femtovg", "unstable-fontique-013"] }
 web-time = { version = "1.1", features = ["serde"] }
 edualc-core = { workspace = true, features = ["demo"] }
 
 [build-dependencies]
-slint-build = { git = "https://github.com/barafael/slint", rev = "3c0bee56b3ea2e99759d5d5dbbd54524207e1e61", version = "1.20.0" }
+slint-build = { git = "https://github.com/barafael/slint", rev = "d846ef231b18d2f5ab8b9566365ed616974ffe39", version = "1.20.0" }
 # The icons (Lucide), written out for the UI as `@image-url("@lucide/<name>.svg")`.
 lucide-static-svg = "1.72"
 
