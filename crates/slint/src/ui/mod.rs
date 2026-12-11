@@ -635,8 +635,8 @@ impl Frontend for SlintFrontend {
 /// monospace family, which an application maps in Slint's font collection (as its maintainers
 /// advise, slint-ui/slint#12953); fontconfig's monospace is another font.
 fn set_monospace(family: &str) {
-    use slint::fontique_012::fontique::GenericFamily;
-    let mut collection = slint::fontique_012::shared_collection();
+    use slint::fontique_013::fontique::GenericFamily;
+    let mut collection = slint::fontique_013::shared_collection();
     if let Some(id) = collection.family_id(family) {
         collection.set_generic_families(GenericFamily::Monospace, std::iter::once(id));
     }
