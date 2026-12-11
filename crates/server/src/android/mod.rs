@@ -24,7 +24,7 @@ use edualc_core::link::{Greeting, Link};
 use edualc_core::sessions::Saved;
 
 use crate::web::widgets::{Button, Icon, IconButton, Lucide};
-use crate::web::{Frame, Shell, View};
+use crate::web::{Frame, Look, Shell, View};
 
 pub mod java;
 
@@ -216,7 +216,7 @@ pub fn App() -> Element {
             });
         }
     });
-    match stage() {
+    let shows = match stage() {
         Stage::Opening => rsx! {
             Screen {}
         },
@@ -241,6 +241,12 @@ pub fn App() -> Element {
                 }
             }
         },
+    };
+    rsx! {
+        Look {
+            document::Stylesheet { href: START_STYLE }
+        }
+        {shows}
     }
 }
 
@@ -249,7 +255,6 @@ pub fn App() -> Element {
 fn Screen(children: Element) -> Element {
     rsx! {
         Frame {
-            document::Stylesheet { href: START_STYLE }
             main { class: "start", {children} }
         }
     }

@@ -35,12 +35,26 @@ pub fn App() -> Element {
         spawn(run(view));
     });
     rsx! {
+        Look {}
         Shell {}
     }
 }
 
-/// What everything the page shows is drawn in: the look and the text size chosen, the
-/// stylesheet and the fonts. The window draws in it, and the app's start screen.
+/// The stylesheet, the fonts and the title, then `children`: stylesheets that build on them.
+/// Drawn by the root, which never goes, for what `Stylesheets` says: the app's start screen can
+/// be replaced as soon as it shows.
+#[component]
+pub fn Look(children: Element) -> Element {
+    rsx! {
+        document::Stylesheet { href: STYLE }
+        Fonts {}
+        document::Title { "edualc" }
+        {children}
+    }
+}
+
+/// What everything the page shows is drawn in: the look and the text size chosen. The window
+/// draws in it, and the app's start screen.
 #[component]
 pub fn Frame(children: Element) -> Element {
     let view = use_context::<View>();
@@ -59,9 +73,6 @@ pub fn Frame(children: Element) -> Element {
         }
     };
     rsx! {
-        document::Stylesheet { href: STYLE }
-        Fonts {}
-        document::Title { "edualc" }
         div {
             class: "window {theme}",
             style,
